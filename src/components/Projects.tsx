@@ -715,7 +715,7 @@ export const Projects: FC<{ onOpenBudget?: () => void }> = ({ onOpenBudget }) =>
           <div className="absolute inset-0 bg-black/90 backdrop-blur-md"></div>
 
           <div
-            className="relative bg-[#080711] border border-white/15 rounded-3xl w-full max-w-6xl max-h-[92vh] overflow-y-auto shadow-2xl flex flex-col lg:flex-row text-left"
+            className="relative bg-[#121029] border border-white/15 rounded-3xl w-full max-w-6xl max-h-[92vh] overflow-y-auto lg:overflow-hidden shadow-2xl flex flex-col lg:flex-row text-left"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close button */}
@@ -730,7 +730,7 @@ export const Projects: FC<{ onOpenBudget?: () => void }> = ({ onOpenBudget }) =>
             </button>
 
             {/* Media Presentation (Left Column) */}
-            <div className="w-full lg:w-1/2 bg-black flex flex-col justify-between relative overflow-hidden">
+            <div className="w-full lg:w-1/2 shrink-0 lg:shrink bg-black flex flex-col justify-between relative overflow-hidden lg:border-r lg:border-white/10">
               {/* Media Switcher Tab (when project has both video and photos) */}
               {selectedProject.videoEmbed && selectedProject.gallery && selectedProject.gallery.length > 0 && (
                 <div className="p-3 bg-black/60 border-b border-white/10 flex items-center gap-2 z-20">
@@ -842,7 +842,7 @@ export const Projects: FC<{ onOpenBudget?: () => void }> = ({ onOpenBudget }) =>
             </div>
 
             {/* Technical Sheet & Content (Right Column) */}
-            <div className="w-full lg:w-1/2 p-6 sm:p-10 flex flex-col justify-between bg-[#121029]">
+            <div className="w-full lg:w-1/2 shrink-0 lg:shrink lg:overflow-y-auto p-6 sm:p-10 flex flex-col justify-between bg-[#121029]">
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-5 lg:pr-12">
                   <div className="inline-block px-3.5 py-1 rounded-full text-[#ea8100] border border-[#ea8100]/40 bg-[#ea8100]/10 text-xs font-ubuntu font-bold tracking-widest uppercase">
